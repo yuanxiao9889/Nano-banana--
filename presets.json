@@ -1,0 +1,125 @@
+{
+  "gemini": [
+    {
+      "id": "portrait-studio",
+      "name": "专业人像摄影",
+      "description": "专业灯光和构图的工作室人像摄影",
+      "config": {
+        "prompt_template": "Create a professional {prompt} portrait photo, studio lighting, 45-degree key light, soft fill light to reduce shadows, medium telephoto lens, clean seamless background, high resolution details, commercial portrait quality"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "landscape-cinematic",
+      "name": "电影级风景摄影",
+      "description": "具有戏剧性照明的史诗级风景摄影",
+      "config": {
+        "prompt_template": "Capture a stunning {prompt} landscape photograph, shot during golden hour, dramatic natural lighting, wide-angle composition, rich colors and contrast, professional landscape photography, award-winning quality"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "product-commercial",
+      "name": "商品摄影",
+      "description": "干净呈现的商业产品摄影",
+      "config": {
+        "prompt_template": "Professional {prompt} product photography, seamless white background, multi-point studio lighting system, high resolution detail capture, commercial advertising quality, perfect for marketing materials"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "concept-digital",
+      "name": "数字概念艺术",
+      "description": "具有奇幻元素的高质量数字概念艺术",
+      "config": {
+        "prompt_template": "Create detailed {prompt} digital concept art, intricate illustration work and professional artstation quality rendering, rich vibrant color palette, fantasy aesthetic elements, trending digital art style, exceptional attention to detail"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "anime-illustration",
+      "name": "日式动漫插画",
+      "description": "色彩鲜艳的日式动漫风格插画",
+      "config": {
+        "prompt_template": "Japanese anime style {prompt} illustration, cel-shaded art, vibrant colors, clean line art, detailed character design, high quality digital illustration, Japanese animation aesthetic"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "photorealistic-render",
+      "name": "超写实渲染",
+      "description": "具有完美细节的超现实3D渲染",
+      "config": {
+        "prompt_template": "Photorealistic {prompt} rendering, ultra-high detail, 8K resolution, perfect lighting and shadows, professional 3D rendering quality, realistic textures and materials"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "oil-classical",
+      "name": "古典油画",
+      "description": "具有大师级品质的传统油画",
+      "config": {
+        "prompt_template": "Classical oil painting style {prompt}, traditional art techniques, rich oil painting texture, masterpiece quality composition, museum-grade artwork, detailed brushstrokes and color harmony"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "watercolor-artistic",
+      "name": "水彩画",
+      "description": "色彩柔和流动的精致水彩画",
+      "config": {
+        "prompt_template": "Watercolor painting style {prompt}, soft flowing colors, delicate brushstrokes, art paper texture, transparent layering technique, elegant and refined artistic style"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "cyberpunk-futuristic",
+      "name": "赛博朋克未来",
+      "description": "具有霓虹灯和高科技元素的未来主义赛博朋克美学",
+      "config": {
+        "prompt_template": "Cyberpunk style {prompt} image, neon lighting, futuristic technology, high-tech environment, dystopian atmosphere, vibrant neon colors, urban sci-fi aesthetic"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "vintage-film",
+      "name": "复古胶片摄影",
+      "description": "具有怀旧氛围的经典胶片摄影",
+      "config": {
+        "prompt_template": "Vintage film photography style {prompt}, classic film grain, nostalgic color grading, retro atmosphere, analog photography aesthetic, timeless composition"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "architecture-modern",
+      "name": "建筑摄影",
+      "description": "线条简洁的专业建筑摄影",
+      "config": {
+        "prompt_template": "Professional {prompt} architectural photography, clean geometric lines, perfect perspective correction, dramatic lighting, high contrast, modern architectural aesthetic, commercial quality"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    },
+    {
+      "id": "food-gourmet",
+      "name": "美食摄影",
+      "description": "完美呈现的诱人美食摄影",
+      "config": {
+        "prompt_template": "Exquisite {prompt} food photography, perfect plating presentation, appetizing colors, professional food styling, soft natural lighting, commercial restaurant quality, mouth-watering appeal"
+      },
+      "created_time": 1756253600.0,
+      "created_date": "2025-08-27 08:00:00"
+    }
+  ],
+  "text_presets": []
+}

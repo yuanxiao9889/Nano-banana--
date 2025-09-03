@@ -1,0 +1,36 @@
+{
+  "title": "ComfyUI Tutu API for Google Gemini",
+  "author": "zhaotututu",
+  "description": "支持多个API提供商（ai.comfly.chat & OpenRouter）的Google Gemini图像生成ComfyUI自定义节点",
+  "reference": "https://github.com/zhaotututu/Comfyui_BananaTutuapi",
+  "files": [
+    "https://github.com/zhaotututu/Comfyui_BananaTutuapi"
+  ],
+  "install_type": "git-clone",
+  "pip": [
+    "requests",
+    "aiohttp",
+    "numpy",
+    "pillow",
+    "opencv-python"
+  ],
+  "nodes": [
+    "TutuGeminiAPI"
+  ],
+  "display_name_mapping": {
+    "TutuGeminiAPI": "Tutu Nano Banana"
+  },
+  "tags": [
+    "gemini",
+    "google",
+    "ai",
+    "图像生成",
+    "api",
+    "comfly",
+    "openrouter"
+  ],
+  "presets": [
+    "gemini"
+  ]
+}
+
